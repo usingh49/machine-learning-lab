@@ -1,0 +1,6 @@
+Hello -> rule Hello! How can I help you?
+Is the library open now? -> 0.91 The library is open 9 am-8 pm.
+Book the lab for Friday -> 0.91 friday: not free.
+Book the lab for Monday -> 0.84 The lab is booked for monday.
+Book the lab for Monday -> 0.84 monday: not free.
+Tell me a joke -> 0.33 I will ask a person to help you.

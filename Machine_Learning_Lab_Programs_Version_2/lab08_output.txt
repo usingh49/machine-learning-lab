@@ -1,0 +1,9 @@
+Tokens: ['win', 'free', 'prize']
+Messages, words: (24, 61)
+TF-IDF: {'free': 0.45, 'now': 0.42, 'prize': 0.53, 'win': 0.58}
+Model               class  precision  recall   F1
+MultinomialNB       ham       1.00     0.67   0.80
+MultinomialNB       spam      0.75     1.00   0.86
+LogisticRegression  ham       0.91     0.83   0.87
+LogisticRegression  spam      0.85     0.92   0.88
+['Claim your FREE phone!!', 'notes of the lecture'] -> [1, 0]

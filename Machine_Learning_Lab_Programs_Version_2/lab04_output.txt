@@ -1,0 +1,8 @@
+                Training       Test data
+Model              MSE     MAE    MSE     R2
+Linear            3.07    1.48   3.38  0.941
+Polynomial 2      1.83    1.29   2.28  0.960
+Polynomial 5      0.53    2.35  11.30  0.803
+Ridge, degree 5   1.52    1.26   2.52  0.956
+Lasso, degree 5   1.86    1.25   2.12  0.963
+Weights: 55  Zero after Lasso: 48

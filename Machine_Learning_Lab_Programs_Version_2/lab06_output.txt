@@ -1,0 +1,11 @@
+Model          Train  Test   AUC
+One tree       1.000  0.808  0.795
+Bagging        1.000  0.835  0.904
+Random Forest  1.000  0.841  0.909
+Boosting       0.892  0.857  0.919
+OOB accuracy: 0.852
+loan            0.381
+income          0.349
+age             0.128
+history_bad     0.055
+history_good    0.043

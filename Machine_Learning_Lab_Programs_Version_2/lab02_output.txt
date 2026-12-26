@@ -1,0 +1,8 @@
+Missing: {'area': 1, 'rooms': 1, 'price': 0}
+Duplicate rows: 1
+Limits: -44 2306  Outliers: [9500.0]
+Filled area: [650, 800, 950, 1200, 1500, 950, 950]
+Min-max : [0.0, 0.18, 0.35, 0.65, 1.0, 0.35, 0.35]
+Standard: [-1.37, -0.78, -0.2, 0.78, 1.95, -0.2, -0.2]
+Pipeline: mean [0.0, 0.0]  SD [1.0, 1.0]
+New flat: [[0.13, -0.11]]

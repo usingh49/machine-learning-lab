@@ -1,0 +1,5 @@
+Shape: (1200, 5)  approved: 0.639
+Model          Precision  Recall   F1    TN FP FN TP
+Logistic Regr.    0.893    0.917  0.905   87 21 16 176
+Naive Bayes       0.856    0.927  0.890   78 30 14 178
+SVM               0.868    0.927  0.897   81 27 14 178

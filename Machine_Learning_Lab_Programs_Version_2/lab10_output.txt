@@ -1,0 +1,7 @@
+Images: (1797, 16, 16, 1)
+CNN, 10 digits: parameters 38282  accuracy 0.983
+Images  from scratch  transfer
+  15       0.417       0.711
+  25       0.756       0.867
+  50       0.928       0.967
+ 100       0.978       0.972

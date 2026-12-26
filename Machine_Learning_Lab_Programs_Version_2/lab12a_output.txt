@@ -1,0 +1,8 @@
+Q-learning  value of the start: 4.44
+   > > v X
+   > > v v
+   ^ X > G
+SARSA  value of the start: 4.19
+   > v v X
+   > > > v
+   ^ X > G

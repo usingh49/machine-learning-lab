@@ -1,0 +1,6 @@
+Training: (1186, 14, 1)  Test: (300, 14, 1)
+Same as yesterday: RMSE 1.62 degrees
+Network    Weights  RMSE, 25 epochs  100 epochs
+SimpleRNN     649          0.92          0.93
+LSTM         2521          1.54          0.92
+GRU          1969          1.12          0.90

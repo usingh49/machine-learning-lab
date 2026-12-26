@@ -1,0 +1,13 @@
+Logistic AUC 0.9916 SD 0.0084
+SVM      AUC 0.9953 SD 0.0051
+Grid  : {'svc__C': 10, 'svc__gamma': 0.03} 0.9959
+[[0.986 0.988 0.988 0.986]
+ [0.991 0.994 0.995 0.994]
+ [0.994 0.995 0.996 0.991]
+ [0.993 0.993 0.994 0.991]]
+Random: C = 1.57, gamma = 0.073, 0.9959
+Confusion matrix: [[39, 3], [1, 71]]
+Test AUC: 0.9927
+Wrong cases: [21, 46, 70, 82]  real: [0, 1, 0, 0]
+Their scores: [0.82, -0.1, 0.21, 0.69]
+Scores from -1 to 1: 19 cases

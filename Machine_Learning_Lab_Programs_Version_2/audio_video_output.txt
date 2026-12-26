@@ -1,0 +1,2 @@
+Audio: (201, 98)  strongest: 440.0
+Video: (4, 8, 8)  motion: [2.0, 2.0, 0.0]
