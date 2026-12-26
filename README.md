@@ -10,7 +10,7 @@ There are twelve labs in Python, from the first model to neural networks and an 
 |---|---|
 | [Machine_Learning_Lab_Programs_Version_2](Machine_Learning_Lab_Programs_Version_2) | Current lab programs. Each `labNN.py` has a `labNN_output.txt` with the output of a real run. |
 | [Machine_Learning_Lab_Programs_Version_1.zip](Machine_Learning_Lab_Programs_Version_1.zip) | Earlier version of the same programs, as one zip file. |
-| Presentations (`.ppsx`) | Five view-only slide shows, one per topic of the course. |
+| [Lecture Presentations](https://github.com/usingh49/machine-learning-lab/releases/tag/v1.0) | Five view-only slide shows (`.ppsx`), one per topic of the course. They are in the release, because they are too large for the file list. |
 
 Version 2 differs from Version 1 in Lab 4 (the polynomial, Ridge and Lasso models use degree 5 in place of degree 6) and in its README.
 
@@ -57,15 +57,15 @@ Every program was run with Python 3.13, NumPy 2.5, Pandas 3.1, Scikit-learn 1.10
 
 ## Presentations
 
-The slide shows are view-only `.ppsx` files. Open one in PowerPoint and it starts as a slide show.
+The slide shows are view-only `.ppsx` files in the [Lecture Presentations release](https://github.com/usingh49/machine-learning-lab/releases/tag/v1.0). Download one, open it in PowerPoint and it starts as a slide show.
 
-| Topic | File | Chapters | Lectures | Labs |
+| Topic | Download | Chapters | Lectures | Labs |
 |---|---|---|---|---|
-| Fundamentals of Machine Learning and AI | `Fundamentals_of_ML_and_AI.ppsx` | 1 to 6 | 1 to 6 | 1 |
-| Data Preparation and Model Evaluation | `Data_Preparation_and_Model_Evaluation.ppsx` | 7 to 18 | 7 to 12 | 2, 3, 8 |
-| Supervised and Unsupervised Learning Algorithms | `Supervised_and_Unsupervised_Learning.ppsx` | 19 to 33 | 13 to 18 | 4 to 8 |
-| Deep Learning Models and Architectures | `Deep_Learning.ppsx` | 34 to 52 | 19 to 24 | 9 to 11 |
-| Advanced Machine Learning and Emerging AI Paradigms | `Reinforcement_Learning_and_Generative_AI.ppsx` | 53 to 64 | 25 to 30 | 12 |
+| Fundamentals of Machine Learning and AI | [Fundamentals_of_ML_and_AI.ppsx](https://github.com/usingh49/machine-learning-lab/releases/download/v1.0/Fundamentals_of_ML_and_AI.ppsx) | 1 to 6 | 1 to 6 | 1 |
+| Data Preparation and Model Evaluation | [Data_Preparation_and_Model_Evaluation.ppsx](https://github.com/usingh49/machine-learning-lab/releases/download/v1.0/Data_Preparation_and_Model_Evaluation.ppsx) | 7 to 18 | 7 to 12 | 2, 3, 8 |
+| Supervised and Unsupervised Learning Algorithms | [Supervised_and_Unsupervised_Learning.ppsx](https://github.com/usingh49/machine-learning-lab/releases/download/v1.0/Supervised_and_Unsupervised_Learning.ppsx) | 19 to 33 | 13 to 18 | 4 to 8 |
+| Deep Learning Models and Architectures | [Deep_Learning.ppsx](https://github.com/usingh49/machine-learning-lab/releases/download/v1.0/Deep_Learning.ppsx) | 34 to 52 | 19 to 24 | 9 to 11 |
+| Advanced Machine Learning and Emerging AI Paradigms | [Reinforcement_Learning_and_Generative_AI.ppsx](https://github.com/usingh49/machine-learning-lab/releases/download/v1.0/Reinforcement_Learning_and_Generative_AI.ppsx) | 53 to 64 | 25 to 30 | 12 |
 
 ## Author
 
